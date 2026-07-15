@@ -1,0 +1,10 @@
+{
+  "domain": "lumogram.is-a.dev",
+  "owner": {
+    "username": "odykovtagir-cpu",
+    "email": "sodykovtagir@gmail.com"
+  },
+  "record": {
+    "CNAME": "putt-taste-craving.ngrok-free.dev"
+  }
+}
