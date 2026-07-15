@@ -6,5 +6,6 @@
   },
   "record": {
     "CNAME": "putt-taste-craving.ngrok-free.dev"
-  }
+},
+  "proxied": true
 }
